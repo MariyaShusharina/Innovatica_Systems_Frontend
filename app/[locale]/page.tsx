@@ -7,6 +7,10 @@ export default function Home() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
       <h1>aaaaaaaaaaaaaaaaa {t("title")}</h1>
+      <div>
+        <i className="icon-Database text-7xl"></i>
+        <i className="icon-LineSegments text-7xl"></i>
+      </div>
       <Image
         className="dark:invert"
         src="/next.svg"

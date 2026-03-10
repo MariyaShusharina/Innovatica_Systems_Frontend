@@ -6,6 +6,7 @@ import { routing } from "@/i18n/routing";
 // import Loading from "../components/Loading";
 // import "react-phone-input-2/lib/style.css";
 // import "../icomoon.css";
+import "../icomoon.css";
 import "../globals.css";
 
 export default async function LocaleLayout({

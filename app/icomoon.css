@@ -1,0 +1,42 @@
+@font-face {
+  font-family: "icomoon";
+  src: url("../public/icomoon/icomoon.eot?r8lkdk");
+  src:
+    url("../public/icomoon/icomoon.eot?r8lkdk#iefix")
+      format("embedded-opentype"),
+    url("../public/icomoon/icomoon.ttf?r8lkdk") format("truetype"),
+    url("../public/icomoon/icomoon.woff?r8lkdk") format("woff"),
+    url("../public/icomoon/icomoon.svg?r8lkdk#icomoon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon-"],
+[class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: "icomoon" !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-Target:before {
+  content: "\e903";
+}
+.icon-Database:before {
+  content: "\e900";
+}
+.icon-Layout:before {
+  content: "\e901";
+}
+.icon-LineSegments:before {
+  content: "\e902";
+}
