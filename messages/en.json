@@ -244,5 +244,13 @@
     "section_2": {
       "title": "Профессиональное присутствие"
     }
+  },
+  "Investors": {
+    "cagr": "CAGR",
+    "revenue": "Выручка",
+    "ebitda": "EBITDA",
+    "profitability": "Profitability",
+    "gross_profit": "Gross profit",
+    "free_cash_flow": "Free cash flow"
   }
 }

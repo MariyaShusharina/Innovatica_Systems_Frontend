@@ -245,5 +245,13 @@
     "section_2": {
       "title": "Информационное присутствие"
     }
+  },
+  "Investors": {
+    "cagr": "CAGR",
+    "revenue": "Выручка",
+    "ebitda": "EBITDA",
+    "profitability": "Рентабельность",
+    "gross_profit": "Валовая прибыль",
+    "free_cash_flow": "Свободный денежный поток"
   }
 }
