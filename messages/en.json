@@ -251,6 +251,13 @@
     "ebitda": "EBITDA",
     "profitability": "Profitability",
     "gross_profit": "Gross profit",
-    "free_cash_flow": "Free cash flow"
+    "free_cash_flow": "Free cash flow",
+    "finance": {
+      "title": "Financial indicators reflect the scaling of product lines.",
+      "button": "Contact us",
+      "cagr": "CAGR of the Russian cybersecurity market for Russian vendors.",
+      "mln": "mln ₽",
+      "year": "y."
+    }
   }
 }

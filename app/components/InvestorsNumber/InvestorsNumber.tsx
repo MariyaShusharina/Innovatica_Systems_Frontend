@@ -46,7 +46,7 @@ export default function InvestorsNumber() {
     <section className="flex flex-wrap flex-col gap-y-8 max-w-283 mx-auto mb-24 px-6 sm:flex-row sm:gap-2.5 sm:mb-44 lg:gap-6 lg:mb-52">
       {investors_numbers_data.map((item) => (
         <div
-          className="relative py-6 px-10 bg-[#1A191A] rounded-4xl sm:py-7 sm:px-8 lg:px-16"
+          className="relative py-6 px-10 bg-[#1A191A] rounded-4xl sm:py-7 sm:px-6 lg:px-16"
           key={item.id}
         >
           {item.more && (
