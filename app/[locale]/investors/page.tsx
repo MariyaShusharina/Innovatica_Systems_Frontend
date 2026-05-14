@@ -5,6 +5,7 @@ import InvestorsFiance from "@/app/components/InvestorsFinace/InvestorsFinace";
 export default function Investors() {
   return (
     <MainLayout>
+      <Header hasButton={true} />
       <InvestorsNumber />
       <InvestorsFiance />
     </MainLayout>
