@@ -26,7 +26,7 @@ export const Contacts = () => {
       </div>
 
       <div className="flex items-center md:justify-start lg:mb-50 md:w-screen">
-        <div className="flex flex-col mb-26 md:max-w-87 lg:w-[22%] mf:mt-0">
+        <div className="flex flex-col md:max-w-87 lg:w-[22%] mf:mt-0">
           <p className="text-neutral-bright-beginning font-medium lg:text-[18px]  leading-5 lg:leading-6 md:text-center md:text-left mb-8">
             {t("contacts.address")}
           </p>
@@ -55,13 +55,13 @@ export const Contacts = () => {
             </a>
           </div>
         </div>
-        <div className="hidden md:block relative max-w-353 w-[80%] z-0 pointer-events-none">
+        <div className="hidden md:block relative max-w-353 w-[80%]">
           <div className="mx-auto">
             <Image
               src="/images/desktop-map.svg"
               alt={t("contacts.map_alt")}
               width={1412}
-              height={776}
+              height={676}
               className="hidden w-full max-w-353 lg:block"
             />
             <Image
