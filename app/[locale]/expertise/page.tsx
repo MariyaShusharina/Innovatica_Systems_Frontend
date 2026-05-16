@@ -1,4 +1,4 @@
-import { Expertise } from "@/components/Expertise/Expertise";
+import { ExpertiseHero } from "@/components/Expertise/ExpertiseHero";
 import { Header } from "@/components/common/Header/Header";
 import { MainLayout } from "@/components/MainLayout/MainLayout";
 import { ExpertiseTabs } from "@/app/components/ExpertiseTabs/ExpertiseTabs";
@@ -10,5 +10,5 @@ export default function ExpertisePage() {
       <Expertise />
       <ExpertiseTabs />
     </MainLayout>
-  )
+  );
 }
